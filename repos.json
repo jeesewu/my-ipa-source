@@ -1,0 +1,32 @@
+{
+  "source": {
+    "name": "My Personal IPA Source",
+    "subtitle": "自动聚合 GitHub Releases 的个人 iOS 侧载源",
+    "description": "由 GitHub Actions 定时抓取上游 GitHub Releases 自动生成，直接引用官方 IPA 直链，不搬运不重打包。兼容 SideStore、LiveContainer、AltStore。",
+    "tintColor": "#4F46E5",
+    "nsfw": true
+  },
+  "settings": {
+    "max_versions": 5,
+    "branch": "main",
+    "source_branch_url": ""
+  },
+  "apps": [
+    {
+      "repo": "FoxSensei001/LoveIwara",
+      "name": "LoveIwara",
+      "subtitle": "Iwara 跨平台第三方客户端",
+      "category": "photo-video",
+      "asset_regex": "\\.ipa$",
+      "include_prerelease": false
+    },
+    {
+      "repo": "pgs666/Han1meViewer-iOS",
+      "name": "Han1meViewer",
+      "subtitle": "Hanime1 iOS 移植客户端",
+      "category": "photo-video",
+      "asset_regex": "\\.ipa$",
+      "include_prerelease": true
+    }
+  ]
+}
