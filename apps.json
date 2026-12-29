@@ -45,6 +45,15 @@
       "category": "photo-video",
       "versions": [
         {
+          "version": "0.5.1",
+          "buildVersion": "12",
+          "date": "2026-12-29T12:17:36Z",
+          "localizedDescription": "# Han1meViewer iOS 0.5.1\n\n> 0.5.1 是预发布版本。欢迎到 [Issues](https://github.com/pgs666/Han1meViewer-iOS/issues) 反馈问题。\n\n## ✨ 改进\n\n- 新增「设置 → 应用 → 识别剪贴板视频链接」，默认关闭\n- 优化首页滚动流畅度，修复从栏目「更多」打开视频时应用卡死的问题\n\n## 🐛 修复\n\n- 适配网站改版，修复视频提示「未解析到可播放源」而无法播放的问题\n\n支持 iOS 16.0 及以上，下载 `Han1meViewer-0.5.1-unsigned.ipa` 后需自行签名。\n\n[安装说明](https://github.com/pgs666/Han1meViewer-iOS/blob/v0.5.1/README.md#-安装) · [GPL-3.0](https://github.com/pgs666/Han1meViewer-iOS/blob/v0.5.1/LICENSE) · [v0.5.0...v0.5.1](https://github.com/pgs666/Han1meViewer-iOS/compare/v0.5.0...v0.5.1)",
+          "downloadURL": "https://github.com/pgs666/Han1meViewer-iOS/releases/download/v0.5.1/Han1meViewer-0.5.1-unsigned.ipa",
+          "size": 20674415,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "0.5.0",
           "buildVersion": "10",
           "date": "2026-12-10T18:27:03Z",
